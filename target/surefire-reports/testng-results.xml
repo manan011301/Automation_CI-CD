@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-10T12:19:12 IST" name="Suite" finished-at="2025-08-10T12:19:51 IST" duration-ms="38822">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="ErrorValidation_2.ErrorTest()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidation_2@3b35a229]" name="ErrorTest" class="rahulshettyacademy.Tests.ErrorValidation_2"/>
+      </group> <!-- ErrorHandling -->
+      <group name="Purchase">
+        <method signature="StandAloneTest_1.standAlone(java.util.HashMap)[pri:0, instance:rahulshettyacademy.Tests.StandAloneTest_1@7bd7d6d6]" name="standAlone" class="rahulshettyacademy.Tests.StandAloneTest_1"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2025-08-10T12:19:12 IST" name="ErrorTest" finished-at="2025-08-10T12:19:18 IST" duration-ms="5110">
+      <class name="rahulshettyacademy.Tests.ErrorValidation_2">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidation_2@3b35a229]" started-at="2025-08-10T12:19:12 IST" name="launchApplication" finished-at="2025-08-10T12:19:16 IST" duration-ms="3960" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="ErrorTest()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidation_2@3b35a229]" started-at="2025-08-10T12:19:16 IST" name="ErrorTest" finished-at="2025-08-10T12:19:17 IST" duration-ms="998" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ErrorTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidation_2@3b35a229]" started-at="2025-08-10T12:19:17 IST" name="tearDown" finished-at="2025-08-10T12:19:18 IST" duration-ms="90" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- rahulshettyacademy.Tests.ErrorValidation_2 -->
+    </test> <!-- ErrorTest -->
+    <test started-at="2025-08-10T12:19:12 IST" name="StandAlone" finished-at="2025-08-10T12:19:51 IST" duration-ms="38822">
+      <class name="rahulshettyacademy.Tests.StandAloneTest_1">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.Tests.StandAloneTest_1@7bd7d6d6]" started-at="2025-08-10T12:19:13 IST" name="launchApplication" finished-at="2025-08-10T12:19:16 IST" duration-ms="2943" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="standAlone(java.util.HashMap)[pri:0, instance:rahulshettyacademy.Tests.StandAloneTest_1@7bd7d6d6]" started-at="2025-08-10T12:19:16 IST" name="standAlone" data-provider="getData" finished-at="2025-08-10T12:19:30 IST" duration-ms="14483" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{prodName=ZARA COAT 3, password=William@123, email=john2025@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- standAlone -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:rahulshettyacademy.Tests.StandAloneTest_1@7bd7d6d6]" started-at="2025-08-10T12:19:30 IST" name="tearDown" finished-at="2025-08-10T12:19:30 IST" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.Tests.StandAloneTest_1@7bd7d6d6]" started-at="2025-08-10T12:19:30 IST" name="launchApplication" finished-at="2025-08-10T12:19:32 IST" duration-ms="1825" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="standAlone(java.util.HashMap)[pri:0, instance:rahulshettyacademy.Tests.StandAloneTest_1@7bd7d6d6]" started-at="2025-08-10T12:19:32 IST" name="standAlone" data-provider="getData" finished-at="2025-08-10T12:19:47 IST" duration-ms="15362" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{prodName=ADIDAS ORIGINAL, password=Iamking@0909, email=shetty2025@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- standAlone -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:rahulshettyacademy.Tests.StandAloneTest_1@7bd7d6d6]" started-at="2025-08-10T12:19:47 IST" name="tearDown" finished-at="2025-08-10T12:19:48 IST" duration-ms="82" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.Tests.StandAloneTest_1@7bd7d6d6]" started-at="2025-08-10T12:19:48 IST" name="launchApplication" finished-at="2025-08-10T12:19:50 IST" duration-ms="2789" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="orderHistory()[pri:0, instance:rahulshettyacademy.Tests.StandAloneTest_1@7bd7d6d6]" started-at="2025-08-10T12:19:50 IST" name="orderHistory" finished-at="2025-08-10T12:19:51 IST" depends-on-methods="rahulshettyacademy.Tests.StandAloneTest_1.standAlone" duration-ms="876" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderHistory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:rahulshettyacademy.Tests.StandAloneTest_1@7bd7d6d6]" started-at="2025-08-10T12:19:51 IST" name="tearDown" finished-at="2025-08-10T12:19:51 IST" duration-ms="84" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- rahulshettyacademy.Tests.StandAloneTest_1 -->
+    </test> <!-- StandAlone -->
+  </suite> <!-- Suite -->
+</testng-results>
